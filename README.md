@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/shirustihaa/leetcode/tree/master/0063-unique-paths-ii) |
+| [0135-candy](https://github.com/shirustihaa/leetcode/tree/master/0135-candy) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -72,4 +73,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/shirustihaa/leetcode/tree/master/0063-unique-paths-ii) |
+## Greedy
+|  |
+| ------- |
+| [0135-candy](https://github.com/shirustihaa/leetcode/tree/master/0135-candy) |
 <!---LeetCode Topics End-->
