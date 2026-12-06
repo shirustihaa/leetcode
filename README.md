@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/shirustihaa/leetcode/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/shirustihaa/leetcode/tree/master/0063-unique-paths-ii) |
 | [0135-candy](https://github.com/shirustihaa/leetcode/tree/master/0135-candy) |
 ## Dynamic Programming
@@ -72,9 +73,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/shirustihaa/leetcode/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/shirustihaa/leetcode/tree/master/0063-unique-paths-ii) |
 ## Greedy
 |  |
 | ------- |
 | [0135-candy](https://github.com/shirustihaa/leetcode/tree/master/0135-candy) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/shirustihaa/leetcode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
