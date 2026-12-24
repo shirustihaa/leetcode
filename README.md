@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/shirustihaa/leetcode/tree/master/0645-set-mismatch) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/shirustihaa/leetcode/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 ## DP on Trees
 |  |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/shirustihaa/leetcode/tree/master/0063-unique-paths-ii) |
 | [0135-candy](https://github.com/shirustihaa/leetcode/tree/master/0135-candy) |
 | [0485-max-consecutive-ones](https://github.com/shirustihaa/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0645-set-mismatch](https://github.com/shirustihaa/leetcode/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/shirustihaa/leetcode/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/shirustihaa/leetcode/tree/master/1929-concatenation-of-array) |
 | [3122-minimum-number-of-operations-to-satisfy-conditions](https://github.com/shirustihaa/leetcode/tree/master/3122-minimum-number-of-operations-to-satisfy-conditions) |
@@ -98,4 +100,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1148-article-views-i](https://github.com/shirustihaa/leetcode/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/shirustihaa/leetcode/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/shirustihaa/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/shirustihaa/leetcode/tree/master/0645-set-mismatch) |
+## Sorting
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/shirustihaa/leetcode/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
